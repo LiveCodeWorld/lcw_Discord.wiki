@@ -15,5 +15,10 @@ Stacks placed in this repository are publically served via https. This means tha
 
 `go to stack url "https://livecodeworld.github.io/lcw_Discord/Order Taker.livecode"`
 
+or:
+
+`go to stack url "https://livecodeworld.github.io/lcw_Discord/test.livecodescript"`
+`put url "https://livecodeworld.github.io/lcw_Discord/WIS_TileGameLib.livecodescript"`
+
 # Security
 We aim to expose this functionality as a controlled handler in the [[StackRunner]] in order to add a layer of safety. Our handler should only allow the user to open stacks served from this repository, and we should provide checking and sanitizing of code together with audits and digital signatures to provide as much security as we are able.
