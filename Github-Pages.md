@@ -9,3 +9,11 @@ To keep things as minimal as possible we choose initially not to have a theme. B
 
 # Custom Domain
 We will also learn how to add a custom domain which gives us independnece - allowing us to move the entire site to another form of hosting when it is mature.
+
+# Go url...
+Stacks placed in this repository are publically served via https. This means that you can open them using:
+
+`go to stack url "https://livecodeworld.github.io/lcw_Discord/Order Taker.livecode"`
+
+# Security
+We aim to expose this functionality as a controlled handler in the [[StackRunner]] in order to add a layer of safety. Our handler should only allow the user to open stacks served from this repository, and we should provide checking and sanitizing of code together with audits and digital signatures to provide as much security as we are able.
