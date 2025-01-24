@@ -1,0 +1,1 @@
+https://lessons.livecode.com/a/1122100-codesigning-and-notarizing-your-lc-standalone-for-distribution-outside-the-mac-appstore-with-xcode-10-to-12
