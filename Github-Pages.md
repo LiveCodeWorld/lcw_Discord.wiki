@@ -13,7 +13,11 @@ We will also learn how to add a custom domain which gives us independnece - allo
 # Go url...
 Stacks placed in this repository are publically served via https. This means that you can open them using:
 
-`go to stack url "https://livecodeworld.github.io/lcw_Discord/Order Taker.livecode"`
+`go to stack url "https://livecodeworld.github.io/lcw_Discord/guide_Test.livecode"`
+
+This raw link works:
+
+'go to stack "go to stack url "https://github.com/LiveCodeWorld/lcw_Discord/raw/refs/heads/main/guide_Test.livecode"`
 
 or:
 
