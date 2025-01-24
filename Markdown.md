@@ -1,1 +1,1 @@
-There are different flavours of markdown. Here we write in [[Github markdown]].
+There are different flavours of markdown. Here we write in [[Github markdown]]. We note that internal links are case insensitive (as they should be), but there are no [[backlinks]].
