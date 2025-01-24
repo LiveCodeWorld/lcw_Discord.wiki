@@ -1,0 +1,1 @@
+The built in Github Wiki allows you to write in [[markdown]]. It also has an [[api]] we can use. So it is in the family of markdown wiki's we inhabit.
