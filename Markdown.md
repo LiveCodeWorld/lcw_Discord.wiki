@@ -1,0 +1,1 @@
+There are different flavours of markdown. Here we write in [[Github markdown]].
