@@ -1,5 +1,5 @@
 # LC lesson on code-signing and notarizing
-Here is a lesson on how to make a standalone on macOS:
+Here is a lesson on how to code sign and notarize your LiveCode standalone for distribution outside the Mac Appstore:
 
 - [Livecode Lesson: howto create macOS standalone](https://lessons.livecode.com/m/4071/l/1653720-code-signing-and-notarizing-your-lc-standalone-for-distribution-outside-the-mac-appstore-with-xcode-13-and-up)
 
